@@ -1,5 +1,11 @@
 # @cryptoapis-io/mcp-blockchain-fees
 
+## 0.6.1
+
+### Patch Changes
+
+- Amount descriptions now state the unit the REST API applies: `blockchain_fees_evm` `value` is whole native coins (not wei); its token `amount` is the token's smallest unit (base units) on the EVM chains, and is read as whole tokens with 6 decimals on tron. No value sent by a tool changes.
+
 ## 0.6.0
 
 ### Minor Changes
