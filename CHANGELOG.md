@@ -1,5 +1,14 @@
 # @cryptoapis-io/mcp-blockchain-fees
 
+## 0.6.2
+
+### Patch Changes
+
+- Updated dependencies [477b166]
+- Updated dependencies [477b166]
+- Updated dependencies [477b166]
+  - @cryptoapis-io/mcp-shared@0.6.0
+
 ## 0.6.1
 
 ### Patch Changes
